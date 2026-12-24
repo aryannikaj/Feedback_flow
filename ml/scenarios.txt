@@ -1,0 +1,105 @@
+BU-login|Nobody can sign in/Login rejects valid credentials/Sign in loops forever|Our whole team is blocked/No access to live orders/We cannot serve customers
+BU-debit|Payment failed but money was deducted/Checkout declined after charging me/My card was debited on a failed order|Funds are missing/No order and no refund/Please help recover my money
+BU-intruder|Someone else signed in/An unknown device accessed my account/That login was not me|My private messages were opened/Please lock my account now/Someone changed my password
+BU-crash|App crashes on launch/Opening the app kills it/Startup keeps failing|All stores are offline/We cannot take payments/Every terminal is down
+BU-erase|My files disappeared/Sync wiped the folder/All documents are gone|No backup exists/We lost months of work/Please recover our data
+BU-privacy|Search shows another company's records/I see other accounts in results/Private profiles appear publicly|Customer emails are exposed/Anyone can read sensitive data/Please stop this leak
+BU-signup|Registration returns 500/New accounts cannot be created/Signup fails for everyone|Our launch is blocked/No customers can join/Enrollment closes in an hour
+BU-transfer|Transfer went to the wrong bank/Payout used an old account/Money landed with a stranger|Please freeze the funds/We risk losing payroll/Our cash is at risk
+BU-mfa|Verification codes never arrive/Two factor login stopped working/Authenticator rejects every code|Locked out of production/Entire support staff has no access/Cannot respond to emergencies
+BU-latency|Requests time out across all regions/The site hangs indefinitely/Every page stalls|No one can work/Service is completely down/All clients are blocked
+BU-double|My card was charged twice/There are duplicate debits/One purchase took two payments|Please reverse the extra charge/My bank balance is negative/Money is missing
+BU-alert|Safety alerts aren't delivered/Emergency notifications stopped/No critical alarm comes through|Staff missed a fire warning/People are at risk/Nobody gets incident warnings
+BU-invoice|Invoices went to unrelated users/Bills are emailed to strangers/Someone else got my receipt|My address is exposed/Bank details are visible/Private data was shared
+BU-stock|Inventory reset to zero/Stock counts have all vanished/The warehouse database is empty|All shipping is halted/Orders are blocked/We lost every item record
+BU-refund|Refund took money from me/My refund became a charge/Returning a product debited my card|Funds are gone/Please undo this transaction/I lost my rent money
+BU-export|Export corrupts the only copy/Downloading erases originals/Backup destroyed our archive|Years of data lost/No recovery available/All records are unreadable
+BU-admin|Guests have administrator rights/Anyone can edit permissions/Read only users can delete accounts|Our security is compromised/Please disable access immediately/Private files are at risk
+BU-session|Logout leaves my session open/Signing out does not revoke access/My profile stays active after logout|Strangers can open my account/Shared computers expose private data/Anyone can read my mail
+BU-orders|All orders fail at submit/Customers cannot place orders/Buy button does nothing for anyone|Our business is down/We are losing sales every minute/No transactions go through
+BU-address|Delivery address changed without consent/Someone redirected my shipment/My order was hijacked|Expensive goods are going to a stranger/Please stop delivery immediately/I did not authorize this
+BU-payroll|Salary payments are stuck/Payroll processing fails/Wages show an error|Nobody got paid today/Deadline is in minutes/Staff funds are missing
+BU-reset|Password reset links work for strangers/I can reset another user's password/Recovery skips identity checks|Anyone can take over accounts/Serious security breach/Private accounts are exposed
+BU-save|Saving silently deletes changes/The editor wiped all drafts/Work disappears on save|My thesis is gone/We lost the entire project/No way to restore anything
+BU-breach|I see purchases I never made/Unknown charges appeared/Someone spent my credit|Please block my card/My savings are gone/These transactions are unauthorized
+BU-outage|Dashboard gives a blank page/Console returns service unavailable/Control panel is offline|All operations stopped/Nobody can manage live incidents/Our entire network is blocked
+BN-logo|The logo is blurry/Header icon looks pixelated/Brand image is stretched|Looks awful/Everything works though/Only cosmetic
+BN-hint|Password hint overlaps the label/Login help text is cut off/Sign in instructions wrap badly|I can still log in/Annoying but minor/Looks messy
+BN-badge|Unread badge stays at one/Notification counter is wrong/Red dot won't go away|Messages still arrive/Drives me crazy/No alerts are missing
+BN-lag|Menu animation stutters/Sidebar opens slowly/Navigation lags a little|Only a second/Still usable/Annoying on repeat
+BN-date|Calendar shows the wrong separator/Date format ignores preferences/Dates render with odd spaces|Values are correct/Just confusing/Looks broken
+BN-dark|Dark mode flashes white/Night theme briefly flickers/Black background blinks on refresh|Only at startup/I hate that flash/Settles quickly
+BN-search|Search highlights the wrong word/Results underline random letters/Query emphasis is broken|Matches are correct/Looks ridiculous/Still finds everything
+BN-signup|Signup shows a typo/Registration heading is misspelled/Welcome screen has bad grammar|Account creation works/Such sloppy writing/Please fix the spelling
+BN-receipt|Receipt preview clips the footer/Invoice margins look wrong/Bill preview wraps strangely|No payment issue/Printed copy is fine/Just a layout glitch
+BN-filter|Sort resets after refresh/Filter selection disappears/List forgets my order|Easy to reapply/Really irritating/No data lost
+BN-avatar|Photo rotates sideways/Avatar is upside down/Profile picture appears flipped|Only in preview/Looks silly/Not a big deal
+BN-language|French menu has English words/Translation misses a label/Settings mixes languages|Meaning is clear/Just inconsistent/Quite distracting
+BN-link|Help link opens twice/FAQ launches duplicate tabs/Support button opens two windows|One extra click/Freaking annoying/Content loads fine
+BN-tooltip|Tooltip covers the title/Hover text hides the heading/Hint box is misplaced|Moving away fixes it/Small nuisance/Why is this so ugly
+BN-recs|Recommendations repeat the same item/Suggestions show duplicates/Product carousel repeats itself|Shopping still works/Wastes space/Really boring
+BN-scroll|Back jumps to the top/Scroll position resets/Returning loses my place|I can scroll again/Minor inconvenience/So frustrating
+BN-mail|Weekly digest arrives twice/Summary emails are duplicated/I get two newsletters|No urgent mail affected/Mildly annoying/Clutters my inbox
+BN-star|Rating stars are misaligned/Review icons overlap/Stars appear off center|Rating saves correctly/Looks terrible/Only visual
+BN-zoom|Zoom makes the caption wrap oddly/Larger text shifts the subtitle/Font scaling breaks spacing|Still readable/Minor layout problem/Looks cramped
+BN-sound|Click sound plays twice/Button makes a double beep/Tap audio echoes|Action runs once/It sounds awful/Only the sound
+BN-print|Printing adds a blank page/PDF ends with empty space/Extra sheet prints at the end|All content is there/Wastes paper/Not losing information
+BN-colour|Selected tab has the wrong shade/Accent color resets/Theme forgets my tint|Rest looks good/Just the color/Very annoying
+BN-cursor|Cursor flickers in notes/Caret blinks unevenly/Text pointer jitters|Typing works/Just distracting/No edits lost
+BN-spelling|Autocorrect changes product names/Spell check flags valid brands/Dictionary marks names wrong|Easy to ignore/Annoying as hell/I can override it
+BN-time|Clock is a minute behind/Time label updates late/Timestamp lags briefly|Refresh fixes it/Not blocking anything/Only on the home screen
+BN-preview|Sticker preview crashes occasionally/Emoji preview closes itself/Opening stickers sometimes fails|Chat works fine/Retry works/No messages lost
+BN-map|Map pin label is clipped/Location name gets truncated/Address label ends too soon|Pin is correct/Full name shows on tap/Only in compact view
+BN-spinner|Loading spinner keeps spinning/Progress bar stays visible/Busy icon never clears|Page already loaded/Everything is usable/It looks stuck
+BN-urgent|Urgent tag has uneven padding/Urgent label is off center/Urgent icon renders too small|No actual emergency/Just a visual bug/Alerts work normally
+BN-footer|Footer disappears in landscape/Bottom credits get hidden/Copyright line is missing|Only when rotated/Doesn't affect navigation/Small display issue
+FU-lock|Please add a panic lock/I need an instant freeze button/Can we get remote account suspension|Someone is using my stolen phone now/An attacker is draining my balance/My account is under attack
+FU-purge|Please add bulk link revocation/We need a way to expire shared links/Can you provide an emergency unshare option|Private records are circulating publicly/Sensitive files are exposed right now/Confidential data is leaking
+FU-backup|We need an immediate offline snapshot/Please provide a full archive download/Can you enable bulk backup today|Server shutdown tonight risks permanent loss/Our only copy will be deleted today/All our data is about to disappear
+FN-dark|Please add dark mode/I want a night theme/Could we get darker colors|Easier on my eyes/I work late/Bright screens hurt
+FN-lang|Can you support Hindi/Please add more languages/I'd like a translation option|My parents would appreciate it/Helpful for new users/English is my second language
+FN-search|Could search accept wildcards/I need partial matching/Please add fuzzy search|I forget exact names/Would save time/Useful for long lists
+FN-notify|Let me mute reminders/Please add quiet hours/I want scheduled notifications|I work shifts/Weekends are noisy/I prefer fewer interruptions
+FN-nav|Pin favorite pages please/Could we customize the sidebar/I'd like navigation shortcuts|Too many clicks today/I visit the same pages daily/Love the app otherwise
+FN-a11y|Please support high contrast/Can you offer stronger contrast/I'd like bolder text colors|Pale text is hard to read/Better for low vision/Helpful outdoors
+FN-key|I wish there were keyboard shortcuts/Please add hotkeys/Can we navigate by keyboard|I prefer not using a mouse/It would be faster/Better accessibility
+FN-recs|Let us hide suggestions/I want to disable recommendations/Please make suggested products optional|I like a clean homepage/They're not relevant/Less clutter would help
+FN-sort|Could we sort by price/Add a cheapest first option please/I'd love a cost filter|Easier comparison/I shop on a budget/Saves scrolling
+FN-signin|Please offer fingerprint login/I'd like biometric sign in/Can we unlock with face recognition|Passwords are tedious/My phone supports it/Just for convenience
+FN-reg|Please allow guest checkout/I wish signup were optional/Can I shop without creating an account|Fewer steps would help/I only buy occasionally/Registration feels long
+FN-pay|Add more payment options please/Could you support local wallets/I'd like to pay by QR|Cards work fine/It's more convenient/I prefer mobile payments
+FN-layout|I want a compact layout/Please reduce the whitespace/Could we get a dense table view|More rows would fit/Great design overall/I use a small display
+FN-tag|Please add an urgent filter/Can we mark notes urgent/I want an urgent priority badge|Just for organizing tasks/No rush on this/It would help planning
+FN-export|I'd love spreadsheet exports/Can we download CSV files/Please add Excel support|I prepare monthly reports/Easier to analyze data/Copying manually is tedious
+FN-share|Let me share lists with friends/Please add collaborative lists/I wish others could edit my wishlist|Useful for families/We shop together/Planning gifts would be easier
+FN-voice|Could we dictate messages/Please add voice input/I'd use speech to text|Typing is slow/I prefer talking/Helpful for accessibility
+FN-chart|I'd love weekly graphs/Please show trends over time/Can we compare months visually|Numbers alone are confusing/I like the current summaries/Useful for meetings
+FN-offline|Please add offline reading/I wish I could cache articles/Can we save pages locally|My commute has poor signal/I travel often/Helpful on planes
+FN-font|Let me pick a font/I'd like adjustable type size/Please offer bigger lettering|Reading would be easier/Default is a bit small/Helps older readers
+FN-undo|Please add undo for edits/I want revision history/Can we roll back changes|Useful for typos/I experiment a lot/Just a suggestion
+FN-calendar|Can we sync with calendars/Please add event reminders/I'd like calendar integration|I plan ahead/It would simplify scheduling/I use Outlook daily
+FN-photo|Please allow multiple photos/I wish uploads supported albums/Can we attach several images|One is not enough/It would save time/I post product reviews
+FN-delivery|Please show delivery estimates/I'd like arrival predictions/Can we see expected shipping dates|I plan orders in advance/Tracking is good already/Useful for gifts
+FN-privacy|Let me hide online status/Please add invisible mode/I want optional presence indicators|I value privacy/Sometimes I want quiet/No security issue
+FN-history|I want recent searches/Please remember past queries/Could we get a search history tab|I repeat searches often/It would save typing/Love the results so far
+FN-widget|I'd love a home screen widget/Can you offer a quick summary tile/Please add a mobile widget|I'd check updates faster/Opening the app takes effort/A glance would be enough
+PN-login|Sign in is finally smooth/Love the new login/Access is effortless now|No more lockouts/The old bug is fixed/Thanks for sorting it
+PN-pay|Checkout worked beautifully/Payment was seamless/Paying is so easy now|No more failed transactions/I love the speed/Great work
+PN-support|Support was fantastic/Your agent was so kind/I'm impressed by the help desk|They solved my issue quickly/Thanks for listening/Really appreciate the patience
+PN-search|Love the search results/Searching is brilliant/The new filters are excellent|Found everything instantly/So accurate/Saves me hours
+PN-theme|Night mode is gorgeous/I adore the dark theme/Love the new colors|Much easier on my eyes/Looks professional/Perfect for evenings
+PN-crash|Thanks for fixing the crashes/The app is stable at last/Love how reliable it is now|It hasn't crashed since/No more lost work/The update helped so much
+PN-speed|Everything feels fast/Pages load instantly now/I'm thrilled with the performance|Even on slow networks/What an improvement/No more waiting
+PN-navigation|Navigation is intuitive/I love the simple menus/The layout feels natural|Nothing is hard to find/Beautiful work/Even my dad uses it easily
+PN-rec|Great recommendations/Suggestions are spot on/Love the personalized picks|Discovered my favorite brand/Very relevant/Exactly my taste
+PN-onboard|Getting started was a breeze/Registration was wonderfully simple/Loved the signup flow|No confusion at all/Done in seconds/Great first impression
+PN-reader|Screen reader support is excellent/Accessibility has improved so much/Love the spoken labels|I can shop independently/Thank you for including us/This means a lot
+PN-refund|Thanks for returning my money/Really happy with the refund process/Excellent handling of the duplicate charge|All funds are back/Nothing is missing now/Problem completely resolved
+PN-alert|I love the reminders/Notifications are really helpful/Great timing on alerts|I never miss events now/Just the right frequency/Thanks for the update
+PN-security|Thanks for securing my account/Great response to the breach/Really appreciate the security team|The attacker is gone/Everything is safe again/Access was fully restored
+PN-design|The redesign looks amazing/Beautiful interface/Loving this fresh look|A little busy but still lovely/Feels polished/Best version so far
+PN-language|Spanish translation is fantastic/Love the language choices/Localization is excellent|My family loves it/Feels natural/Makes everything easier
+PN-sync|Sync works perfectly now/Thanks for restoring my documents/Backup recovery was excellent|All files are back/No data was lost/Everything is in place
+PN-cart|Love the shopping basket/Cart is so easy to manage/Really pleased with saved items|Very convenient/Works across devices/Makes shopping fun
+PN-value|Fantastic value for money/I'm delighted with this subscription/Worth every penny|I recommend it to colleagues/Glad I upgraded/Keep it up
+PN-mobile|The mobile app is excellent/Love the tablet experience/Really enjoying the phone version|Desktop is slower but this is great/Perfect on the go/My favorite travel companion

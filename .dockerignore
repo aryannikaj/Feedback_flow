@@ -1,0 +1,11 @@
+**
+!backend/
+!backend/requirements.txt
+!backend/runtime.lock
+!backend/app/**
+!backend/alembic/**
+!backend/alembic.ini
+!ml/
+!ml/pyproject.toml
+!ml/src/**
+**/__pycache__

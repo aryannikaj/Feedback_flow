@@ -1,0 +1,1012 @@
+{
+  "timestamp": "2026-12-22T18:08:06.919744+00:00",
+  "selected": {
+    "Bug Report": {
+      "precision": 0.8376068376068376,
+      "recall": 0.9074074074074074,
+      "f1-score": 0.8711111111111111,
+      "support": 216.0
+    },
+    "Feature Request": {
+      "precision": 0.9791666666666666,
+      "recall": 0.6962962962962963,
+      "f1-score": 0.8138528138528138,
+      "support": 135.0
+    },
+    "General Praise": {
+      "precision": 0.6568627450980392,
+      "recall": 0.8271604938271605,
+      "f1-score": 0.73224043715847,
+      "support": 81.0
+    },
+    "accuracy": 0.8263888888888888,
+    "macro avg": {
+      "precision": 0.8245454164571812,
+      "recall": 0.8102880658436215,
+      "f1-score": 0.8057347873741315,
+      "support": 432.0
+    },
+    "weighted avg": {
+      "precision": 0.8479547668426344,
+      "recall": 0.8263888888888888,
+      "f1-score": 0.8271796418517731,
+      "support": 432.0
+    },
+    "matrix": [
+      [
+        196,
+        1,
+        19
+      ],
+      [
+        25,
+        94,
+        16
+      ],
+      [
+        13,
+        1,
+        67
+      ]
+    ],
+    "threshold": null,
+    "objective": 0.8057347873741315,
+    "name": "LR pairs C=4 balanced",
+    "algorithm": "LogisticRegression",
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true,
+      "max_features": 15000
+    },
+    "params": {
+      "C": 4,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 500,
+      "multi_class": "deprecated",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 407,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "candidates": [
+    {
+      "Bug Report": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 81.0
+      },
+      "accuracy": 0.5,
+      "macro avg": {
+        "precision": 0.16666666666666666,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2222222222222222,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1-score": 0.3333333333333333,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          216,
+          0,
+          0
+        ],
+        [
+          135,
+          0,
+          0
+        ],
+        [
+          81,
+          0,
+          0
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.2222222222222222,
+      "name": "Majority",
+      "algorithm": "DummyClassifier",
+      "tfidf": {},
+      "params": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "most_frequent"
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7452471482889734,
+        "recall": 0.9074074074074074,
+        "f1-score": 0.8183716075156576,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.9397590361445783,
+        "recall": 0.5777777777777777,
+        "f1-score": 0.7155963302752294,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6162790697674418,
+        "recall": 0.654320987654321,
+        "f1-score": 0.6347305389221557,
+        "support": 81.0
+      },
+      "accuracy": 0.7569444444444444,
+      "macro avg": {
+        "precision": 0.7670950847336645,
+        "recall": 0.7131687242798354,
+        "f1-score": 0.7228994922376809,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.7818505985210629,
+        "recall": 0.7569444444444444,
+        "f1-score": 0.7518216330167422,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          196,
+          2,
+          18
+        ],
+        [
+          42,
+          78,
+          15
+        ],
+        [
+          25,
+          3,
+          53
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.7228994922376809,
+      "name": "LR words C=1 None",
+      "algorithm": "LogisticRegression",
+      "tfidf": {},
+      "params": {
+        "C": 1,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 500,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 407,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.8165938864628821,
+        "recall": 0.8657407407407407,
+        "f1-score": 0.8404494382022472,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.9278350515463918,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7758620689655172,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6132075471698113,
+        "recall": 0.8024691358024691,
+        "f1-score": 0.6951871657754011,
+        "support": 81.0
+      },
+      "accuracy": 0.7916666666666666,
+      "macro avg": {
+        "precision": 0.7858788283930284,
+        "recall": 0.7782921810699589,
+        "f1-score": 0.7704995576477218,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.8132218119340281,
+        "recall": 0.7916666666666666,
+        "f1-score": 0.7930292092357354,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          187,
+          3,
+          26
+        ],
+        [
+          30,
+          90,
+          15
+        ],
+        [
+          12,
+          4,
+          65
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.7704995576477218,
+      "name": "LR words C=4 balanced",
+      "algorithm": "LogisticRegression",
+      "tfidf": {},
+      "params": {
+        "C": 4,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 500,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 407,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7244094488188977,
+        "recall": 0.8518518518518519,
+        "f1-score": 0.7829787234042553,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.7560975609756098,
+        "recall": 0.45925925925925926,
+        "f1-score": 0.5714285714285714,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.59375,
+        "recall": 0.7037037037037037,
+        "f1-score": 0.6440677966101694,
+        "support": 81.0
+      },
+      "accuracy": 0.7013888888888888,
+      "macro avg": {
+        "precision": 0.6914190032648359,
+        "recall": 0.6716049382716051,
+        "f1-score": 0.6661583638143321,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.7098133372143268,
+        "recall": 0.7013888888888888,
+        "f1-score": 0.6908235021379631,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          184,
+          8,
+          24
+        ],
+        [
+          58,
+          62,
+          15
+        ],
+        [
+          12,
+          12,
+          57
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.6661583638143321,
+      "name": "NB words alpha=0.1",
+      "algorithm": "MultinomialNB",
+      "tfidf": {},
+      "params": {
+        "alpha": 0.1,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7142857142857143,
+        "recall": 0.9027777777777778,
+        "f1-score": 0.7975460122699386,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.8157894736842105,
+        "recall": 0.45925925925925926,
+        "f1-score": 0.5876777251184834,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6385542168674698,
+        "recall": 0.654320987654321,
+        "f1-score": 0.6463414634146342,
+        "support": 81.0
+      },
+      "accuracy": 0.7175925925925926,
+      "macro avg": {
+        "precision": 0.7228764682791317,
+        "recall": 0.6721193415637859,
+        "f1-score": 0.6771884002676853,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.7318059833318236,
+        "recall": 0.7175925925925926,
+        "f1-score": 0.7036113196247392,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          195,
+          5,
+          16
+        ],
+        [
+          59,
+          62,
+          14
+        ],
+        [
+          19,
+          9,
+          53
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.6771884002676853,
+      "name": "NB words alpha=1",
+      "algorithm": "MultinomialNB",
+      "tfidf": {},
+      "params": {
+        "alpha": 1,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7563636363636363,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.8472505091649695,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 1.0,
+        "recall": 0.6518518518518519,
+        "f1-score": 0.7892376681614349,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6811594202898551,
+        "recall": 0.5802469135802469,
+        "f1-score": 0.6266666666666667,
+        "support": 81.0
+      },
+      "accuracy": 0.7939814814814815,
+      "macro avg": {
+        "precision": 0.8125076855511638,
+        "recall": 0.7316872427983538,
+        "f1-score": 0.7543849479976904,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.818399209486166,
+        "recall": 0.7939814814814815,
+        "f1-score": 0.7877620258829331,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          208,
+          0,
+          8
+        ],
+        [
+          33,
+          88,
+          14
+        ],
+        [
+          34,
+          0,
+          47
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.7543849479976904,
+      "name": "LR pairs C=1 None",
+      "algorithm": "LogisticRegression",
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "max_features": 15000
+      },
+      "params": {
+        "C": 1,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 500,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 407,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.8376068376068376,
+        "recall": 0.9074074074074074,
+        "f1-score": 0.8711111111111111,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.9791666666666666,
+        "recall": 0.6962962962962963,
+        "f1-score": 0.8138528138528138,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6568627450980392,
+        "recall": 0.8271604938271605,
+        "f1-score": 0.73224043715847,
+        "support": 81.0
+      },
+      "accuracy": 0.8263888888888888,
+      "macro avg": {
+        "precision": 0.8245454164571812,
+        "recall": 0.8102880658436215,
+        "f1-score": 0.8057347873741315,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.8479547668426344,
+        "recall": 0.8263888888888888,
+        "f1-score": 0.8271796418517731,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          196,
+          1,
+          19
+        ],
+        [
+          25,
+          94,
+          16
+        ],
+        [
+          13,
+          1,
+          67
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.8057347873741315,
+      "name": "LR pairs C=4 balanced",
+      "algorithm": "LogisticRegression",
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "max_features": 15000
+      },
+      "params": {
+        "C": 4,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 500,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 407,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.8347826086956521,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8609865470852018,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.8910891089108911,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7627118644067796,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6435643564356436,
+        "recall": 0.8024691358024691,
+        "f1-score": 0.7142857142857143,
+        "support": 81.0
+      },
+      "accuracy": 0.8032407407407407,
+      "macro avg": {
+        "precision": 0.789812024680729,
+        "recall": 0.7860082304526749,
+        "f1-score": 0.7793280419258987,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.8165249677141626,
+        "recall": 0.8032407407407407,
+        "f1-score": 0.8027693025982908,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          192,
+          4,
+          20
+        ],
+        [
+          29,
+          90,
+          16
+        ],
+        [
+          9,
+          7,
+          65
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.7793280419258987,
+      "name": "NB pairs alpha=0.1",
+      "algorithm": "MultinomialNB",
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "max_features": 15000
+      },
+      "params": {
+        "alpha": 0.1,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7553956834532374,
+        "recall": 0.9722222222222222,
+        "f1-score": 0.8502024291497976,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.9404761904761905,
+        "recall": 0.5851851851851851,
+        "f1-score": 0.7214611872146118,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.7285714285714285,
+        "recall": 0.6296296296296297,
+        "f1-score": 0.6754966887417219,
+        "support": 81.0
+      },
+      "accuracy": 0.7870370370370371,
+      "macro avg": {
+        "precision": 0.8081477675002855,
+        "recall": 0.7290123456790124,
+        "f1-score": 0.749053435035377,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.8082037941075711,
+        "recall": 0.7870370370370371,
+        "f1-score": 0.7772134647185377,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          210,
+          1,
+          5
+        ],
+        [
+          42,
+          79,
+          14
+        ],
+        [
+          26,
+          4,
+          51
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.749053435035377,
+      "name": "NB pairs alpha=1",
+      "algorithm": "MultinomialNB",
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "max_features": 15000
+      },
+      "params": {
+        "alpha": 1,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7023411371237458,
+        "recall": 0.9722222222222222,
+        "f1-score": 0.8155339805825242,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 1.0,
+        "recall": 0.5037037037037037,
+        "f1-score": 0.6699507389162561,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.7384615384615385,
+        "recall": 0.5925925925925926,
+        "f1-score": 0.6575342465753424,
+        "support": 81.0
+      },
+      "accuracy": 0.7546296296296297,
+      "macro avg": {
+        "precision": 0.8136008918617614,
+        "recall": 0.6895061728395061,
+        "f1-score": 0.7143396553580409,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.8021321070234114,
+        "recall": 0.7546296296296297,
+        "f1-score": 0.7404142674354689,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          210,
+          0,
+          6
+        ],
+        [
+          56,
+          68,
+          11
+        ],
+        [
+          33,
+          0,
+          48
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.7143396553580409,
+      "name": "LR characters C=1 None",
+      "algorithm": "LogisticRegression",
+      "tfidf": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_features": 20000,
+        "sublinear_tf": true
+      },
+      "params": {
+        "C": 1,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 500,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 407,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7649402390438247,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8222698072805139,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.987012987012987,
+        "recall": 0.562962962962963,
+        "f1-score": 0.7169811320754716,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6057692307692307,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.6810810810810811,
+        "support": 81.0
+      },
+      "accuracy": 0.7662037037037037,
+      "macro avg": {
+        "precision": 0.7859074856086808,
+        "recall": 0.7432098765432098,
+        "f1-score": 0.7401106734790223,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.8044934087327016,
+        "recall": 0.7662037037037037,
+        "f1-score": 0.7628942101165447,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          192,
+          1,
+          23
+        ],
+        [
+          41,
+          76,
+          18
+        ],
+        [
+          18,
+          0,
+          63
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.7401106734790223,
+      "name": "LR characters C=4 balanced",
+      "algorithm": "LogisticRegression",
+      "tfidf": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_features": 20000,
+        "sublinear_tf": true
+      },
+      "params": {
+        "C": 4,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 500,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 407,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.7231404958677686,
+        "recall": 0.8101851851851852,
+        "f1-score": 0.7641921397379913,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.8695652173913043,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.5882352941176471,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.5371900826446281,
+        "recall": 0.8024691358024691,
+        "f1-score": 0.6435643564356436,
+        "support": 81.0
+      },
+      "accuracy": 0.6944444444444444,
+      "macro avg": {
+        "precision": 0.7099652653012337,
+        "recall": 0.6856995884773663,
+        "f1-score": 0.6653305967637606,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.7340325188645347,
+        "recall": 0.6944444444444444,
+        "f1-score": 0.6865879161124435,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          175,
+          7,
+          34
+        ],
+        [
+          53,
+          60,
+          22
+        ],
+        [
+          14,
+          2,
+          65
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.6653305967637606,
+      "name": "NB characters alpha=0.1",
+      "algorithm": "MultinomialNB",
+      "tfidf": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_features": 20000,
+        "sublinear_tf": true
+      },
+      "params": {
+        "alpha": 0.1,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    },
+    {
+      "Bug Report": {
+        "precision": 0.684931506849315,
+        "recall": 0.9259259259259259,
+        "f1-score": 0.7874015748031497,
+        "support": 216.0
+      },
+      "Feature Request": {
+        "precision": 0.9838709677419355,
+        "recall": 0.45185185185185184,
+        "f1-score": 0.6192893401015228,
+        "support": 135.0
+      },
+      "General Praise": {
+        "precision": 0.6923076923076923,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6792452830188679,
+        "support": 81.0
+      },
+      "accuracy": 0.7291666666666666,
+      "macro avg": {
+        "precision": 0.7870367222996476,
+        "recall": 0.6814814814814815,
+        "f1-score": 0.6953120659745134,
+        "support": 432.0
+      },
+      "weighted avg": {
+        "precision": 0.7797331231517047,
+        "recall": 0.7291666666666666,
+        "f1-score": 0.7145871967493385,
+        "support": 432.0
+      },
+      "matrix": [
+        [
+          200,
+          1,
+          15
+        ],
+        [
+          65,
+          61,
+          9
+        ],
+        [
+          27,
+          0,
+          54
+        ]
+      ],
+      "threshold": null,
+      "objective": 0.6953120659745134,
+      "name": "NB characters alpha=1",
+      "algorithm": "MultinomialNB",
+      "tfidf": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_features": 20000,
+        "sublinear_tf": true
+      },
+      "params": {
+        "alpha": 1,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    }
+  ],
+  "checksum": "a131ac5c0e4c2fe01d01995ef6b90e7763cf6af73eceef6b3d3f8faf07533182"
+}

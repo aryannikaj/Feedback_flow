@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+@import './workspace.css';
+
+.action {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold shadow-xs transition cursor-pointer disabled:cursor-wait;
+}
+.hero {
+  @apply relative overflow-hidden rounded-2xl px-7 sm:px-10 flex items-center text-white min-h-40 py-8 shadow-sm;
+  background: linear-gradient(108deg, #172454 12%, #303593 58%, #6053ec);
+}
+.badge {
+  @apply inline-flex gap-2 items-center rounded-full px-3 py-1.5 bg-slate-100 text-slate-600 text-xs font-semibold;
+}
+.badge::before {
+  content: '';
+  @apply size-2 rounded-full bg-slate-400;
+}
+.Operational {
+  @apply bg-emerald-50 text-emerald-800;
+}
+.Operational::before {
+  @apply bg-emerald-500;
+}
+.Unavailable {
+  @apply bg-red-50 text-red-800;
+}
+.Unavailable::before {
+  @apply bg-red-500;
+}
+@media (max-width: 440px) {
+  header .action {
+    font-size: 12px;
+    padding: 8px;
+    gap: 4px;
+  }
+  header .action svg:first-child {
+    display: none;
+  }
+  header .wrap {
+    flex-wrap: wrap;
+    height: auto;
+    padding-block: 14px;
+    gap: 8px;
+  }
+}

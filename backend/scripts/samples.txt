@@ -1,0 +1,60 @@
+B! The app crashes whenever I try to complete a payment.
+F Please add a dark mode to the mobile app.
+P The new onboarding experience is so easy to follow!
+B! I can't log in after resetting my password.
+F Could we export our monthly reports as CSV files?
+B The search results take a long time to load.
+P Support helped me recover all my work in minutes.
+F! We need to revoke active sessions for former employees today.
+B! My card was charged twice for a single order.
+F Add a way to pin important projects to the top.
+B Some icons overlap on the tablet checkout screen.
+P Your keyboard shortcuts save me so much time.
+B! The password reset link immediately expires.
+F Can we receive a weekly digest of open tickets?
+F Please let us group invoices by client.
+P Thank you for making the billing page clearer.
+B The date filter resets when I switch tabs.
+B! A private report is visible to other teams.
+F I would like to schedule reports in my local time zone.
+P The app feels much faster since the last update.
+F! Please add an emergency pause for outgoing campaigns.
+B The page freezes when I upload a large photo.
+F Allow multiple people to edit drafts together.
+P The support team explained every step very clearly.
+B! Checkout keeps saying payment failed on every card.
+B My profile image disappears after refreshing.
+F Can you add a calendar view for deadlines?
+B! I received another customer's invoice by email.
+P The new navigation makes everything easy to find.
+F Please integrate with our shared team calendar.
+B I get duplicate notifications on my phone.
+F We would love customizable dashboard widgets.
+P The mobile layout is excellent on my small screen.
+B! All saved drafts disappeared after the update.
+F Could you support more invoice currencies?
+B Sorting by name puts blank entries first.
+P The live chat response was quick and helpful.
+F Let me archive old workspaces in bulk.
+B! The app closes on startup after installing the latest version.
+P Importing our contacts took less than a minute.
+B The receipt download is missing its last page.
+F Add labels to help us organize customer requests.
+P I love the clean design of the new reports.
+B! Our account is locked and the whole team is blocked.
+F Please allow larger attachments in support messages.
+B The loading spinner stays visible after saving.
+F Can you include a print-friendly order summary?
+P Your help articles made setup really straightforward.
+B! I cannot cancel an unauthorized subscription renewal.
+F Add a shortcut to reopen the last closed tab.
+P The redesigned checkout is much easier to use.
+B The text in the sidebar gets cut off in French.
+F I need a reminder before each trial expires.
+B! Verification codes never arrive and I can't sign in.
+P Your team resolved my refund request the same day.
+B The order history loads slowly on mobile data.
+F Please support exporting charts as images.
+B The back button clears my active filters.
+P I appreciate the improved screen reader support.
+F Add an option to save frequently used searches.

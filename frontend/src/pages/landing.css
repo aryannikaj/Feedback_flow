@@ -1,0 +1,412 @@
+.landing {
+  padding: 0;
+  max-width: none;
+  letter-spacing: -0.02em;
+}
+.ff-hero {
+  background:
+    linear-gradient(180deg, #03160c78, #04160044 65%, #04150791),
+    radial-gradient(ellipse at 50% 45%, #122707c2, transparent 67%),
+    url('/glass.png') center/cover;
+  color: white;
+  padding: 0 5vw 180px;
+}
+.ff-bar,
+.ff-logo,
+.ff-logo span,
+.ff-bar nav,
+.ff-pill,
+.ff-actions,
+.ff-kicker,
+.ff-picks,
+.ff-demo h2,
+.ff-score div,
+.ff-features a div,
+.ff-faq a,
+.ff-faq summary,
+.landing footer {
+  display: flex;
+  align-items: center;
+}
+.ff-bar {
+  max-width: 1440px;
+  margin: auto;
+  justify-content: space-between;
+  padding: 25px 0;
+}
+.ff-logo {
+  gap: 12px;
+  font-size: 23px;
+  font-weight: 650;
+  letter-spacing: -1px;
+}
+.ff-logo span {
+  gap: 3px;
+  transform: skew(-21deg);
+  padding-left: 4px;
+}
+.ff-logo i {
+  background: #ddfa81;
+  height: 24px;
+  width: 7px;
+  border-radius: 5px;
+}
+.ff-logo i:nth-child(2) {
+  height: 18px;
+}
+.ff-logo i:last-child {
+  height: 12px;
+}
+.ff-bar nav {
+  gap: 32px;
+  padding: 0;
+}
+.ff-bar nav a {
+  margin: 0;
+  padding: 7px 0;
+  color: white;
+  font-size: 14px;
+  background: transparent;
+}
+.ff-bar nav a:hover,
+.landing footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.ff-pill,
+.ff-kicker,
+.ff-picks button {
+  border-radius: 99px;
+  gap: 9px;
+  justify-content: center;
+  font-weight: 500;
+}
+.ff-pill {
+  padding: 0 24px;
+  min-height: 51px;
+  font-size: 15px;
+  transition: transform 0.18s;
+}
+.ff-pill:hover,
+.ff-features a:hover {
+  transform: translateY(-3px);
+}
+.ff-pill.white {
+  color: #121611;
+  background: white;
+  min-height: 42px;
+  font-size: 14px;
+  padding: 0 19px;
+}
+.ff-intro {
+  text-align: center;
+  padding: clamp(40px, 5vh, 78px) 0 0;
+}
+.ff-kicker,
+.glass-button {
+  background: #ffffff17;
+  backdrop-filter: blur(18px);
+  border: 1px solid #ffffff57;
+}
+.ff-kicker {
+  width: fit-content;
+  margin: 0 auto;
+  font-size: 13px;
+  padding: 7px 14px;
+}
+.ff-kicker svg {
+  color: #ddfa81;
+}
+.ff-intro h1 {
+  font-size: clamp(55px, 6.65vw, 108px);
+  letter-spacing: -0.067em;
+  line-height: 0.99;
+  margin: 24px auto;
+  font-weight: 500;
+}
+.ff-intro em {
+  font-weight: 600;
+  color: #e1fa97;
+}
+.ff-intro p {
+  font-size: clamp(17px, 1.4vw, 21px);
+  max-width: 485px;
+  margin: auto;
+  line-height: 1.42;
+  text-wrap: balance;
+  color: #f5f7ec;
+}
+.ff-actions {
+  justify-content: center;
+  gap: 12px;
+  margin: 30px auto 0;
+}
+.lime-button {
+  background: #def88b;
+  color: #142009;
+}
+.ff-body {
+  max-width: 1200px;
+  width: 90%;
+  margin: auto;
+}
+.ff-demo {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  position: relative;
+  background: var(--surface);
+  margin: -118px auto 0;
+  padding: 13px;
+  border-radius: 32px;
+  max-width: 960px;
+  box-shadow: 0 15px 42px #132a0712;
+  scroll-margin-top: 24px;
+}
+.ff-sample,
+.ff-output {
+  padding: clamp(22px, 2.3vw, 35px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+.ff-demo h2 {
+  font-size: 15px;
+  font-weight: 500;
+  gap: 9px;
+  letter-spacing: -0.02em;
+}
+.ff-sample blockquote {
+  font-size: clamp(23px, 1.9vw, 32px);
+  line-height: 1.23;
+  letter-spacing: -0.04em;
+  max-width: 420px;
+}
+.ff-picks {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.ff-picks button {
+  padding: 7px 13px;
+  border: 1px solid var(--edge);
+  font-size: 12px;
+}
+.ff-picks button[aria-pressed='true'],
+.ff-picks button:hover {
+  background: var(--ink);
+  color: var(--surface);
+}
+.ff-output {
+  background: var(--bg);
+  border-radius: 23px;
+  min-height: 248px;
+}
+.ff-output h2 span {
+  font-size: 12px;
+  color: var(--green);
+  margin-left: auto;
+}
+.ff-output button {
+  text-decoration: underline;
+}
+.ff-score div,
+.ff-features a div,
+.ff-faq summary {
+  justify-content: space-between;
+}
+.ff-score strong {
+  font-size: 17px;
+  font-weight: 500;
+}
+.ff-score span,
+.ff-output small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.ff-score meter {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: 9px;
+  margin-top: 8px;
+  border: 0;
+}
+.ff-score meter::-webkit-meter-bar {
+  background: var(--edge);
+  border: none;
+}
+.ff-score meter::-webkit-meter-optimum-value {
+  background: linear-gradient(90deg, #7850bb, #bb9df8);
+  border-radius: 10px;
+}
+.ff-score.urgency meter::-webkit-meter-optimum-value {
+  background: linear-gradient(90deg, #7e9f1b, #c3df54);
+}
+.ff-section {
+  padding: 88px 0;
+}
+.ff-section h2 {
+  font-size: clamp(32px, 3.5vw, 52px);
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+  font-weight: 500;
+}
+#workflow h2 {
+  text-align: center;
+  margin-bottom: 36px;
+}
+.ff-features,
+.ff-faq {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ff-features a {
+  padding: 30px;
+  border-radius: 26px;
+  background: var(--surface);
+  transition: transform 0.2s;
+}
+.ff-features a:nth-child(2) {
+  background: #def88b;
+  color: #162406;
+}
+.ff-features a:nth-child(2) p {
+  color: #405019;
+}
+.ff-features h3 {
+  font-size: 23px;
+  letter-spacing: -0.04em;
+  margin: 40px 0 8px;
+}
+.ff-section p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.55;
+}
+.ff-faq {
+  grid-template-columns: 1fr 1.3fr;
+  border-block: 1px solid var(--edge);
+}
+.ff-faq a {
+  color: var(--accent);
+  gap: 8px;
+  margin-top: 20px;
+  width: fit-content;
+}
+.ff-faq summary {
+  list-style: none;
+  font-size: 18px;
+  gap: 15px;
+  cursor: pointer;
+  padding: 18px 0;
+}
+.ff-faq details[open] svg {
+  transform: rotate(45deg);
+}
+.ff-faq details + details {
+  border-top: 1px solid var(--edge);
+}
+.ff-faq p {
+  padding-bottom: 22px;
+}
+.landing footer {
+  padding: 34px 0;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.landing footer .ff-logo {
+  margin-right: auto;
+}
+.landing footer i {
+  background: var(--green);
+}
+@media (max-width: 850px) {
+  .ff-bar nav {
+    display: none;
+  }
+  .ff-features,
+  .ff-faq {
+    grid-template-columns: 1fr;
+  }
+  .ff-features h3 {
+    margin-top: 18px;
+  }
+  .ff-section {
+    padding: 52px 0;
+  }
+  .ff-demo {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ff-sample,
+  .ff-output {
+    padding: 20px;
+  }
+}
+@media (max-width: 680px) {
+  .ff-demo {
+    grid-template-columns: 1fr;
+    padding: 10px;
+    border-radius: 25px;
+    margin-top: -82px;
+  }
+  .ff-hero {
+    padding-bottom: 124px;
+  }
+  .ff-bar {
+    padding: 19px 0;
+  }
+  .ff-logo {
+    font-size: 18px;
+    gap: 8px;
+  }
+  .ff-logo i {
+    width: 5px;
+    height: 20px;
+  }
+  .ff-pill.white {
+    font-size: 12px;
+    min-height: 36px;
+    padding: 0 12px;
+    gap: 4px;
+  }
+  .ff-intro {
+    padding-top: 38px;
+  }
+  .ff-intro h1 {
+    font-size: 10vw;
+    line-height: 1.06;
+    margin: 20px 0;
+  }
+  .ff-intro p {
+    font-size: 16px;
+  }
+  .ff-actions {
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+  .ff-actions .ff-pill {
+    padding: 0 13px;
+    font-size: 13px;
+    min-height: 45px;
+    gap: 5px;
+  }
+  .ff-sample {
+    padding: 15px 10px 23px;
+  }
+  .ff-output {
+    min-height: 225px;
+  }
+  .ff-picks button {
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+  .landing footer {
+    font-size: 13px;
+    gap: 16px;
+  }
+  .landing footer .ff-logo {
+    width: 100%;
+  }
+}

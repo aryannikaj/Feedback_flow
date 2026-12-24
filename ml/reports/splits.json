@@ -1,0 +1,64 @@
+{
+  "overlaps": {
+    "train-validation": {
+      "id": 0,
+      "text": 0,
+      "scenario_group": 0,
+      "cosine_ge_085": 0,
+      "max_similarity": 0.5930216194611501
+    },
+    "train-test": {
+      "id": 0,
+      "text": 0,
+      "scenario_group": 0,
+      "cosine_ge_085": 0,
+      "max_similarity": 0.6935799834063548
+    },
+    "validation-test": {
+      "id": 0,
+      "text": 0,
+      "scenario_group": 0,
+      "cosine_ge_085": 0,
+      "max_similarity": 0.5077524002897477
+    }
+  },
+  "train": {
+    "rows": 1971,
+    "groups": 73,
+    "category": {
+      "Bug Report": 1053,
+      "Feature Request": 540,
+      "General Praise": 378
+    },
+    "urgency": {
+      "Normal": 1485,
+      "Urgent": 486
+    }
+  },
+  "validation": {
+    "rows": 432,
+    "groups": 16,
+    "category": {
+      "Bug Report": 216,
+      "Feature Request": 135,
+      "General Praise": 81
+    },
+    "urgency": {
+      "Normal": 297,
+      "Urgent": 135
+    }
+  },
+  "test": {
+    "rows": 432,
+    "groups": 16,
+    "category": {
+      "Bug Report": 216,
+      "Feature Request": 135,
+      "General Praise": 81
+    },
+    "urgency": {
+      "Normal": 297,
+      "Urgent": 135
+    }
+  }
+}

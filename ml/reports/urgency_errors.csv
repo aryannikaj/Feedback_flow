@@ -1,0 +1,91 @@
+id,text,category,urgency,source,scenario_group,predicted
+2738,"since monday, thanks for restoring my documents — all files are back",General Praise,Normal,Customer Support,PN-sync,Urgent
+2753,"on my work pc, backup recovery was excellent — everything is in place",General Praise,Normal,Email,PN-sync,Urgent
+2664,access was fully restored... great repsonse to the breach! happy to share details,General Praise,Normal,Customer Support,PN-security,Urgent
+2113,please add undo for edits. just a suggestion.,Feature Request,Normal,Customer Support,FN-undo,Urgent
+2732,"while travelling, sync works pefrectly now — no data was lost",General Praise,Normal,Web,PN-sync,Urgent
+865,signup shows a typo. account creation works.,Bug Report,Normal,Web,BN-signup,Urgent
+1076,"on android, product carousel repeats itself — watses space",Bug Report,Normal,Mobile Application,BN-recs,Urgent
+2733,no data was lost... sync works perfectly now! any thoughts?,General Praise,Normal,Email,PN-sync,Urgent
+2130,i experiment a lot... can we roll back changes! thought you should know,Feature Request,Normal,Customer Support,FN-undo,Urgent
+2669,"in chrome, really appreciate the security team — everything is safe again",General Praise,Normal,Email,PN-security,Urgent
+2748,all files are back... backup recovery was excellent! hope this helps,General Praise,Normal,Web,PN-sync,Urgent
+2739,all files are back... thanks for restoring my documents! thought you should know,General Praise,Normal,Web,PN-sync,Urgent
+2728,sync works perfectly now. all files are back.,General Praise,Normal,Email,PN-sync,Urgent
+2649,the attacker is gone... thanks for securing my account! fyi,General Praise,Normal,Web,PN-security,Urgent
+866,"this morning, signup shows a typo — account creation works",Bug Report,Normal,Email,BN-signup,Urgent
+876,account creation works... registration heading is misspelled! can send a screenshot,Bug Report,Normal,Mobile Application,BN-signup,Urgent
+2741,"on my laptop, thanks for restoring my documents — no data was lost",General Praise,Normal,Web,PN-sync,Urgent
+874,registration heading is misspelled. account creation works.,Bug Report,Normal,Email,BN-signup,Urgent
+2672,"on the web, really appreciate the security team — access was fully restored",General Praise,Normal,Email,PN-security,Urgent
+2654,"in chrome, thanks for securing my account — access was fully restored",General Praise,Normal,Customer Support,PN-security,Urgent
+875,"in our office, registration heading is misspelled — account creation works",Bug Report,Normal,Web,BN-signup,Urgent
+873,please fix the spelling... signup shows a typo! any thoughts?,Bug Report,Normal,Email,BN-signup,Urgent
+2737,thanks for restoring my documents. all files are back.,General Praise,Normal,Mobile Application,PN-sync,Urgent
+2648,"on android, thanks for securing my account — the attacker is gone",General Praise,Normal,Email,PN-security,Urgent
+2747,"since monday, backup recovery was excellent — all files are back",General Praise,Normal,Mobile Application,PN-sync,Urgent
+2670,everything is safe again... really aprpeciate the security team! thanks for reading,General Praise,Normal,Web,PN-security,Urgent
+1598,"since monday, can you support hindi — heplful for new users",Feature Request,Normal,Email,FN-lang,Urgent
+2742,no data was lost... thanks for restoring my documents! hope this helps,General Praise,Normal,Customer Support,PN-sync,Urgent
+957,only in preview... avatar is upside down! sent from my phone,Bug Report,Normal,Web,BN-avatar,Urgent
+2749,backup recovery was excellent. no data was lost.,General Praise,Normal,Email,PN-sync,Urgent
+877,registration heading is misspelled. such slpopy writing.,Bug Report,Normal,Web,BN-signup,Urgent
+2671,really appreciate the security team. access was fully restored.,General Praise,Normal,Web,PN-security,Urgent
+2730,all files are back... sync works pefrectly now! fyi,General Praise,Normal,Customer Support,PN-sync,Urgent
+2658,the attacker is gone... great response to the breach! sent from my phone,General Praise,Normal,Customer Support,PN-security,Urgent
+2112,i experiment a lot... please add undo for edits! can send a screenshot,Feature Request,Normal,Email,FN-undo,Urgent
+2393,"in our office, searching is brilliant — saves me hours",General Praise,Normal,Mobile Application,PN-search,Urgent
+868,singup shows a typo. such sloppy writing.,Bug Report,Normal,Web,BN-signup,Urgent
+867,account creation works... signup shows a typo! sharing this here,Bug Report,Normal,Web,BN-signup,Urgent
+2668,really appreciate the security team. everything is safe again.,General Praise,Normal,Customer Support,PN-security,Urgent
+966,only in preview... profile picture apepars flipped! happy to share details,Bug Report,Normal,Customer Support,BN-avatar,Urgent
+2114,"on my work pc, please add undo for edits — just a suggestion",Feature Request,Normal,Email,FN-undo,Urgent
+968,"since monday, profile picture appears flipped — looks silly",Bug Report,Normal,Web,BN-avatar,Urgent
+2133,just a suggestion... can we roll back changes! thought you should know,Feature Request,Normal,Customer Support,FN-undo,Urgent
+971,"on my work pc, profile picture appears flipped — not a big deal",Bug Report,Normal,Email,BN-avatar,Urgent
+2752,backup recovery was excellent. everything is in place.,General Praise,Normal,Customer Support,PN-sync,Urgent
+869,"on android, signup shows a typo — such sloppy writing",Bug Report,Normal,Email,BN-signup,Urgent
+2750,"on android, backup recovery was execllent — no data was lost",General Praise,Normal,Mobile Application,PN-sync,Urgent
+952,photo rotates sideways. not a big deal.,Bug Report,Normal,Mobile Application,BN-avatar,Urgent
+2131,can we roll back changes. just a suggestion.,Feature Request,Normal,Customer Support,FN-undo,Urgent
+2110,please add undo for edits. i experiment a lot.,Feature Request,Normal,Email,FN-undo,Urgent
+2655,access was fully restored... thanks for securing my account! sharing this here,General Praise,Normal,Customer Support,PN-security,Urgent
+961,avatar is upside down. not a big deal.,Bug Report,Normal,Mobile Application,BN-avatar,Urgent
+2132,"on my laptop, can we roll back changes — just a suggestion",Feature Request,Normal,Web,FN-undo,Urgent
+2673,access was fully restored... really appreciate the security team! thanks for reading,General Praise,Normal,Email,PN-security,Urgent
+2650,thanks for securing my account. everything is safe again.,General Praise,Normal,Web,PN-security,Urgent
+872,"on android, signup shows a typo — please fix the spelling",Bug Report,Normal,Customer Support,BN-signup,Urgent
+2667,the attacker is gone... really appreciate the security team! hope this helps,General Praise,Normal,Customer Support,PN-security,Urgent
+885,account creation works... welcome screen has bad grammar! sent from my phone,Bug Report,Normal,Email,BN-signup,Urgent
+2731,sync works perfectly now. no data was lost.,General Praise,Normal,Mobile Application,PN-sync,Urgent
+2647,thanks for seucring my account. the attacker is gone.,General Praise,Normal,Customer Support,PN-security,Urgent
+2656,great response to the breach. the attacker is gone.,General Praise,Normal,Mobile Application,PN-security,Urgent
+1931,"in our office, can we mark notes urgent — no rush on this",Feature Request,Normal,Web,FN-tag,Urgent
+2666,"this morning, really appreciate the security team — the attacker is gone",General Praise,Normal,Mobile Application,PN-security,Urgent
+2665,really appreciate the security team. the attacker is gone.,General Praise,Normal,Customer Support,PN-security,Urgent
+969,looks silly... profile picture appears flipped! happy to share details,Bug Report,Normal,Email,BN-avatar,Urgent
+1602,english is my second language... can you support hindi! sent from my phone,Feature Request,Normal,Mobile Application,FN-lang,Urgent
+960,looks silly... avatar is upside down! sent from my phone,Bug Report,Normal,Customer Support,BN-avatar,Urgent
+2653,thanks for seucring my account. access was fully restored.,General Praise,Normal,Email,PN-security,Urgent
+2662,great response to the breach. acecss was fully restored.,General Praise,Normal,Customer Support,PN-security,Urgent
+2746,backup recovery was excellent. all files are back.,General Praise,Normal,Web,PN-sync,Urgent
+871,signup shows a typo. please fix the spelling.,Bug Report,Normal,Email,BN-signup,Urgent
+2651,"on my laptop, thanks for securing my account — everything is safe again",General Praise,Normal,Customer Support,PN-security,Urgent
+970,profile picture appears flipped. not a big deal.,Bug Report,Normal,Customer Support,BN-avatar,Urgent
+2740,thanks for restoring my documents. no data was lost.,General Praise,Normal,Email,PN-sync,Urgent
+2107,please add undo for edits. useful for typos.,Feature Request,Normal,Email,FN-undo,Urgent
+2657,"this morning, great response to the breach — the attacker is gone",General Praise,Normal,Customer Support,PN-security,Urgent
+965,"on android, profile picture appears flipped — only in preview",Bug Report,Normal,Customer Support,BN-avatar,Urgent
+2660,"on my work pc, great response to the breach — everything is safe again",General Praise,Normal,Email,PN-security,Urgent
+2128,can we roll back changes. i experiment a lot.,Feature Request,Normal,Mobile Application,FN-undo,Urgent
+972,not a big deal... profile picture appears flipped! can send a screenshot,Bug Report,Normal,Customer Support,BN-avatar,Urgent
+2659,great response to the breach. everything is safe again.,General Praise,Normal,Web,PN-security,Urgent
+953,"this morning, photo rotates sideways — not a big deal",Bug Report,Normal,Email,BN-avatar,Urgent
+2751,no data was lost... backup recovery was excellent! thanks for reading,General Praise,Normal,Email,PN-sync,Urgent
+954,not a big deal... photo rotates sideways! sent from my phone,Bug Report,Normal,Mobile Application,BN-avatar,Urgent
+2754,everything is in place... backup recovery was excellent! sent from my phone,General Praise,Normal,Mobile Application,PN-sync,Urgent
+967,profile picture appears flipped. looks silly.,Bug Report,Normal,Web,BN-avatar,Urgent
+963,not a big deal... avatar is upside down! hope this helps,Bug Report,Normal,Mobile Application,BN-avatar,Urgent
+2663,"on my phone, great response to the breach — access was fully retsored",General Praise,Normal,Mobile Application,PN-security,Urgent
+1599,heplful for new users... can you support hindi! fyi,Feature Request,Normal,Email,FN-lang,Urgent
+962,"using a tablet, avatar is upside down — not a big deal",Bug Report,Normal,Email,BN-avatar,Urgent

@@ -1,0 +1,61 @@
+id,text,category,urgency,source,scenario_group,predicted
+2734,sync works perfectly now. everything is in place.,General Praise,Normal,Customer Support,PN-sync,Bug Report
+1565,"on my work pc, can you enable bulk backup today — all our data is about to disappear",Feature Request,Urgent,Email,FU-backup,Bug Report
+436,guests have administrator rights. please disable access immediately.,Bug Report,Urgent,Customer Support,BU-admin,Feature Request
+1056,shopping still works... recommendations repeat the same item! hope this helps,Bug Report,Normal,Web,BN-recs,General Praise
+2753,"on my work pc, backup recovery was excellent — everything is in place",General Praise,Normal,Email,PN-sync,Bug Report
+1553,"in chrome, please provide a full archive download — our only copy will be deleted today",Feature Request,Urgent,Mobile Application,FU-backup,Bug Report
+2744,"in our office, thanks for restoring my documents — everything is in place",General Praise,Normal,Email,PN-sync,Bug Report
+1564,can you enable bulk backup today. all our data is about to disappear.,Feature Request,Urgent,Customer Support,FU-backup,Bug Report
+2386,searching is brilliant. found everything instantly.,General Praise,Normal,Email,PN-search,Bug Report
+2732,"while travelling, sync works pefrectly now — no data was lost",General Praise,Normal,Web,PN-sync,Bug Report
+2392,searching is brilliant. saves me hours.,General Praise,Normal,Email,PN-search,Bug Report
+1069,suggestions show duplicates. really boring.,Bug Report,Normal,Email,BN-recs,General Praise
+2394,saves me hours... seraching is brilliant! happy to share details,General Praise,Normal,Email,PN-search,Bug Report
+1939,i want an urgent priority badge. no rush on this.,Feature Request,Normal,Web,FN-tag,Bug Report
+1060,recommendations repeat the same item. really boring.,Bug Report,Normal,Customer Support,BN-recs,General Praise
+2733,no data was lost... sync works perfectly now! any thoughts?,General Praise,Normal,Email,PN-sync,Bug Report
+2735,"since monday, sync works perfectly now — everything is in place",General Praise,Normal,Web,PN-sync,Bug Report
+2649,the attacker is gone... thanks for securing my account! fyi,General Praise,Normal,Web,PN-security,Bug Report
+2741,"on my laptop, thanks for restoring my documents — no data was lost",General Praise,Normal,Web,PN-sync,Bug Report
+2749,backup recovery was excellent. no data was lost.,General Praise,Normal,Email,PN-sync,Bug Report
+1941,no rush on this... i want an urgent priority badge! sharing this here,Feature Request,Normal,Mobile Application,FN-tag,Bug Report
+1561,can you enable bulk backup today. our only copy will be deleted today.,Feature Request,Urgent,Mobile Application,FU-backup,Bug Report
+1071,really boring... suggestions show duplicates! any thoughts?,Bug Report,Normal,Customer Support,BN-recs,General Praise
+2745,everything is in place... thanks for restoring my documents! just wanted to mention it,General Praise,Normal,Customer Support,PN-sync,Bug Report
+2393,"in our office, searching is brilliant — saves me hours",General Praise,Normal,Mobile Application,PN-search,Bug Report
+2387,"since monday, searching is brilliant — found everything instantly",General Praise,Normal,Customer Support,PN-search,Bug Report
+1055,"since monday, recommendations repeat the same item — shopping still works",Bug Report,Normal,Email,BN-recs,General Praise
+2752,backup recovery was excellent. everything is in place.,General Praise,Normal,Customer Support,PN-sync,Bug Report
+2750,"on android, backup recovery was execllent — no data was lost",General Praise,Normal,Mobile Application,PN-sync,Bug Report
+2652,everything is safe again... thanks for securing my account! can send a screenshot,General Praise,Normal,Web,PN-security,Bug Report
+1563,our only copy will be deelted today... can you enable bulk backup today! just wanted to mention it,Feature Request,Urgent,Mobile Application,FU-backup,Bug Report
+2743,thanks for restoring my documents. everything is in place.,General Praise,Normal,Customer Support,PN-sync,Bug Report
+2736,everything is in place... sync works perfectly now! thats my experience,General Praise,Normal,Customer Support,PN-sync,Bug Report
+117,please recover our data... my files disappeared! thanks for reading,Bug Report,Urgent,Web,BU-erase,Feature Request
+1552,please provide a full archive download. our only copy will be deleted today.,Feature Request,Urgent,Web,FU-backup,Bug Report
+2650,thanks for securing my account. everything is safe again.,General Praise,Normal,Web,PN-security,Bug Report
+1556,"in chrome, please provide a full archive download — all our data is about to disappear",Feature Request,Urgent,Customer Support,FU-backup,Bug Report
+2731,sync works perfectly now. no data was lost.,General Praise,Normal,Mobile Application,PN-sync,Bug Report
+1566,all our data is about to disappear... can you enable bulk backup today! sharing this here,Feature Request,Urgent,Customer Support,FU-backup,Bug Report
+2647,thanks for seucring my account. the attacker is gone.,General Praise,Normal,Customer Support,PN-security,Bug Report
+1557,all our data is about to disappear... please provide a full archive download! fyi,Feature Request,Urgent,Email,FU-backup,Bug Report
+1544,"on android, we need an immediate offline snapshot — our only copy will be deleted today",Feature Request,Urgent,Web,FU-backup,Bug Report
+1062,really boring... recommendations repeat the same item! any thoughts?,Bug Report,Normal,Mobile Application,BN-recs,General Praise
+1054,recommendations repeat the same item. shopping still works.,Bug Report,Normal,Email,BN-recs,General Praise
+1554,our only copy will be deleted today... please provide a full archive download! sharing this here,Feature Request,Urgent,Email,FU-backup,Bug Report
+2388,found everything instantly... searching is brilliant! happy to share details,General Praise,Normal,Web,PN-search,Bug Report
+1562,"using a tablet, can you enable bulk backup today — our only copy will be deleted today",Feature Request,Urgent,Customer Support,FU-backup,Bug Report
+2651,"on my laptop, thanks for securing my account — everything is safe again",General Praise,Normal,Customer Support,PN-security,Bug Report
+1555,please provide a full archive download. all our data is about to disappear.,Feature Request,Urgent,Email,FU-backup,Bug Report
+438,please disable access immediately... guests have administrator rights! sharing this here,Bug Report,Urgent,Web,BU-admin,Feature Request
+1940,"after the update, i want an urgent priority badge — no rush on this",Feature Request,Normal,Customer Support,FN-tag,Bug Report
+2660,"on my work pc, great response to the breach — everything is safe again",General Praise,Normal,Email,PN-security,Bug Report
+1061,"on android, recommendations repeat the same item — really boring",Bug Report,Normal,Web,BN-recs,General Praise
+2659,great response to the breach. everything is safe again.,General Praise,Normal,Web,PN-security,Bug Report
+1064,"this morning, suggestions show duplicates — shopping still works",Bug Report,Normal,Customer Support,BN-recs,General Praise
+2751,no data was lost... backup recovery was excellent! thanks for reading,General Praise,Normal,Email,PN-sync,Bug Report
+2754,everything is in place... backup recovery was excellent! sent from my phone,General Praise,Normal,Mobile Application,PN-sync,Bug Report
+1543,we need an immediate offline snapshot. our only copy will be deleted today.,Feature Request,Urgent,Mobile Application,FU-backup,Bug Report
+1070,"after the update, suggestions show duplicates — really boring",Bug Report,Normal,Mobile Application,BN-recs,General Praise
+1545,our only copy will be deleted today... we need an immediate offline snapshot! thanks for reading,Feature Request,Urgent,Mobile Application,FU-backup,Bug Report
